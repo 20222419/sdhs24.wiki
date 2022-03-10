@@ -20,6 +20,7 @@ page_사대부고1
 * [위키피디아 정보](https://ko.wikipedia.org/wiki/%EC%A0%95%EB%B3%B4)
 * [SW 교육 포탈 EBS 이솦](https://www.ebssw.kr/)
 * [펜타토닉스](https://namu.wiki/new_edit_request/%ED%8E%9C%ED%83%80%ED%86%A0%EB%8B%89%EC%8A%A4?redirected=1)
+* [드럼](https://namu.wiki/w/%EB%93%9C%EB%9F%BC)
 
 # 수업 자료들
 
