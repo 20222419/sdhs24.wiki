@@ -10,6 +10,7 @@ Home
 * [(1)강원사대부고 테스트 위키 1](page_사대부고1)
 * [(2)강원사대부고 테스트 위키 2](page_사대부고2)
 * [공무원](https://namu.wiki/w/%EA%B3%B5%EB%AC%B4%EC%9B%90)
+* [행정학과](https://namu.wiki/w/%ED%96%89%EC%A0%95%ED%95%99%EA%B3%BC)
 
 page_사대부고1 
 
